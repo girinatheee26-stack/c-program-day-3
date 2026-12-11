@@ -1,0 +1,25 @@
+#include <stdio.h>
+
+int main() {
+    int dailyWage, status, presentDays, weeklySalary, totalSalary = 0;
+    printf("Daily wage: ");
+    scanf("%d", &dailyWage);
+
+    for (int week = 1; week <= 4; week++) {
+        presentDays = 0;
+        printf("Week %d: ", week);
+        for (int day = 1; day <= 5; day++) {
+            scanf("%d", &status);
+            if (status == 1) {
+                presentDays++;
+            }
+        }
+        weeklySalary = presentDays * dailyWage;
+        printf("Week %d Present Days = %d\n", week, presentDays);
+        printf("Week %d Salary = %d\n\n", week, weeklySalary);
+        totalSalary += weeklySalary;
+    }
+
+    printf("Total Salary for 4 weeks = %d\n", totalSalary);
+    return 0;
+}
