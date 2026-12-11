@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+int main() {
+    int dailyWage, weeklySalary, totalSalary = 0;
+
+    for (int week = 1; week <= 4; week++) {
+        weeklySalary = 0;
+        printf("Week %d:\n", week);
+        for (int day = 1; day <= 5; day++) {
+            printf("  Enter wage for day %d: ", day);
+            scanf("%d", &dailyWage);
+            weeklySalary += dailyWage;
+        }
+        printf("Week %d Salary = %d\n\n", week, weeklySalary);
+        totalSalary += weeklySalary;
+    }
+
+    printf("Total Salary = %d\n", totalSalary);
+    return 0;
+}
